@@ -1,31 +1,9 @@
 {
-  "updated_at": "2026-12-05T21:20:27+09:00",
-  "total_count": 1,
+  "updated_at": "2026-12-06T05:45:29+09:00",
+  "total_count": 0,
   "errors": {
-    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7d407db01090>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
+    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7c0174501090>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
     "severance": null
   },
-  "jobs": [
-    {
-      "hospital": "세브란스병원-신촌",
-      "source": "YUHS Recruiter",
-      "title": "[일반-신촌] 임상병리사(계약직) 세브)진단검사의학팀 26.11 모집 (육아휴직 대체)",
-      "status": "접수중",
-      "career_type": "일반채용",
-      "application_period": "2026.11.26 00:00 ~ 2026.12.05 23:59",
-      "deadline_count": 0,
-      "positions": [
-        {
-          "employment_type": "계약직",
-          "department": "진단검사의학팀",
-          "headcount": "1명",
-          "qualification": "임상병리사 면허",
-          "contract_period": "발령일 ~ 최대 2028.03.31"
-        }
-      ],
-      "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273443&systemKindCode=MRS2",
-      "jobnotice_sn": 273443,
-      "scraped_at": "2026-12-05T21:19:41+09:00"
-    }
-  ]
+  "jobs": []
 }
