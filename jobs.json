@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:12:04+09:00",
+  "updated_at": "2026-12-18T14:41:49+09:00",
   "total_count": 4,
   "errors": {
     "snuh": null,
@@ -25,7 +25,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275401&systemKindCode=MRS2",
       "jobnotice_sn": 275401,
-      "scraped_at": "2026-12-18T09:11:19+09:00"
+      "scraped_at": "2026-12-18T14:41:00+09:00"
     },
     {
       "hospital": "세브란스병원-강남",
@@ -46,7 +46,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275256&systemKindCode=MRS2",
       "jobnotice_sn": 275256,
-      "scraped_at": "2026-12-18T09:12:01+09:00"
+      "scraped_at": "2026-12-18T14:41:46+09:00"
     },
     {
       "hospital": "세브란스병원-용인",
@@ -67,7 +67,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275430&systemKindCode=MRS2",
       "jobnotice_sn": 275430,
-      "scraped_at": "2026-12-18T09:12:03+09:00"
+      "scraped_at": "2026-12-18T14:41:47+09:00"
     },
     {
       "hospital": "세브란스병원-용인",
@@ -88,7 +88,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275324&systemKindCode=MRS2",
       "jobnotice_sn": 275324,
-      "scraped_at": "2026-12-18T09:12:03+09:00"
+      "scraped_at": "2026-12-18T14:41:48+09:00"
     }
   ]
 }
