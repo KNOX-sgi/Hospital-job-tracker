@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T21:57:51+09:00",
-  "total_count": 4,
+  "updated_at": "2026-12-21T02:35:38+09:00",
+  "total_count": 3,
   "errors": {
-    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7fe927e63550>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
+    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7fb20335f790>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
     "severance": null
   },
   "jobs": [
@@ -13,7 +13,7 @@
       "status": "접수중",
       "career_type": "일반채용",
       "application_period": "2026.12.17 00:00 ~ 2026.12.26 23:59",
-      "deadline_count": 6,
+      "deadline_count": 5,
       "positions": [
         {
           "employment_type": "계약직",
@@ -25,28 +25,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275401&systemKindCode=MRS2",
       "jobnotice_sn": 275401,
-      "scraped_at": "2026-12-20T21:57:05+09:00"
-    },
-    {
-      "hospital": "세브란스병원-강남",
-      "source": "YUHS Recruiter",
-      "title": "[일반-강남] 임상병리사(계약직) 신경과/소아청소년과 26.12 모집",
-      "status": "접수중",
-      "career_type": "일반채용",
-      "application_period": "2026.12.14 00:00 ~ 2026.12.20 23:59",
-      "deadline_count": 0,
-      "positions": [
-        {
-          "employment_type": "계약직",
-          "department": "",
-          "headcount": "1명",
-          "qualification": "임상병리사 면허",
-          "contract_period": "채용일로부터 1년 * 추후 연장 여부 결정"
-        }
-      ],
-      "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275256&systemKindCode=MRS2",
-      "jobnotice_sn": 275256,
-      "scraped_at": "2026-12-20T21:57:49+09:00"
+      "scraped_at": "2026-12-21T02:34:50+09:00"
     },
     {
       "hospital": "세브란스병원-용인",
@@ -55,7 +34,7 @@
       "status": "접수중",
       "career_type": "일반채용",
       "application_period": "2026.12.15 00:00 ~ 2026.12.21 23:59",
-      "deadline_count": 1,
+      "deadline_count": 0,
       "positions": [
         {
           "employment_type": "계약직",
@@ -67,7 +46,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275430&systemKindCode=MRS2",
       "jobnotice_sn": 275430,
-      "scraped_at": "2026-12-20T21:57:50+09:00"
+      "scraped_at": "2026-12-21T02:35:36+09:00"
     },
     {
       "hospital": "세브란스병원-용인",
@@ -76,7 +55,7 @@
       "status": "접수중",
       "career_type": "일반채용",
       "application_period": "2026.12.15 00:00 ~ 2026.12.21 23:59",
-      "deadline_count": 1,
+      "deadline_count": 0,
       "positions": [
         {
           "employment_type": "계약직",
@@ -88,7 +67,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275324&systemKindCode=MRS2",
       "jobnotice_sn": 275324,
-      "scraped_at": "2026-12-20T21:57:50+09:00"
+      "scraped_at": "2026-12-21T02:35:37+09:00"
     }
   ]
 }
