@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T23:11:14+09:00",
-  "total_count": 3,
+  "updated_at": "2026-12-22T07:09:52+09:00",
+  "total_count": 1,
   "errors": {
-    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7ff02b0d4e90>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
+    "snuh": null,
     "severance": null
   },
   "jobs": [
@@ -13,7 +13,7 @@
       "status": "접수중",
       "career_type": "일반채용",
       "application_period": "2026.12.17 00:00 ~ 2026.12.26 23:59",
-      "deadline_count": 5,
+      "deadline_count": 4,
       "positions": [
         {
           "employment_type": "계약직",
@@ -25,49 +25,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275401&systemKindCode=MRS2",
       "jobnotice_sn": 275401,
-      "scraped_at": "2026-12-21T23:10:30+09:00"
-    },
-    {
-      "hospital": "세브란스병원-용인",
-      "source": "YUHS Recruiter",
-      "title": "[일반-용인] 병리팀 임상병리사(계약직) 신규채용 26.12",
-      "status": "접수중",
-      "career_type": "일반채용",
-      "application_period": "2026.12.15 00:00 ~ 2026.12.21 23:59",
-      "deadline_count": 0,
-      "positions": [
-        {
-          "employment_type": "계약직",
-          "department": "병리팀",
-          "headcount": "2명",
-          "qualification": "임상병리사 면허",
-          "contract_period": "발령일로부터 1년(이후 근무평가에 따라 연장가능)"
-        }
-      ],
-      "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275430&systemKindCode=MRS2",
-      "jobnotice_sn": 275430,
-      "scraped_at": "2026-12-21T23:11:12+09:00"
-    },
-    {
-      "hospital": "세브란스병원-용인",
-      "source": "YUHS Recruiter",
-      "title": "[일반-용인] 진단검사의학팀 임상병리사(휴직대체 계약직) 신규채용 26.12",
-      "status": "접수중",
-      "career_type": "일반채용",
-      "application_period": "2026.12.15 00:00 ~ 2026.12.21 23:59",
-      "deadline_count": 0,
-      "positions": [
-        {
-          "employment_type": "계약직",
-          "department": "진단검사의학팀",
-          "headcount": "1명",
-          "qualification": "임상병리사 면허",
-          "contract_period": "발령일로부터 2027.04.25.까지"
-        }
-      ],
-      "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275324&systemKindCode=MRS2",
-      "jobnotice_sn": 275324,
-      "scraped_at": "2026-12-21T23:11:13+09:00"
+      "scraped_at": "2026-12-22T07:09:06+09:00"
     }
   ]
 }
