@@ -1,31 +1,9 @@
 {
-  "updated_at": "2026-12-26T23:24:27+09:00",
-  "total_count": 1,
+  "updated_at": "2026-12-27T03:59:36+09:00",
+  "total_count": 0,
   "errors": {
-    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7f22b605b810>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
+    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7f3f8df82010>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
     "severance": null
   },
-  "jobs": [
-    {
-      "hospital": "세브란스병원-신촌",
-      "source": "YUHS Recruiter",
-      "title": "[일반-신촌] 임상병리사(계약직) 심혈관)심장내과 26.12 모집",
-      "status": "접수중",
-      "career_type": "일반채용",
-      "application_period": "2026.12.17 00:00 ~ 2026.12.26 23:59",
-      "deadline_count": 0,
-      "positions": [
-        {
-          "employment_type": "계약직",
-          "department": "",
-          "headcount": "1명",
-          "qualification": "임상병리사 면허",
-          "contract_period": ""
-        }
-      ],
-      "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=275401&systemKindCode=MRS2",
-      "jobnotice_sn": 275401,
-      "scraped_at": "2026-12-26T23:23:44+09:00"
-    }
-  ]
+  "jobs": []
 }
