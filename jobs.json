@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T03:19:09+09:00",
+  "updated_at": "2026-12-31T08:51:44+09:00",
   "total_count": 1,
   "errors": {
-    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7f2f58fe7a10>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
+    "snuh": null,
     "severance": null
   },
   "jobs": [
@@ -25,7 +25,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276608&systemKindCode=MRS2",
       "jobnotice_sn": 276608,
-      "scraped_at": "2026-12-31T03:18:19+09:00"
+      "scraped_at": "2026-12-31T08:50:58+09:00"
     }
   ]
 }
