@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-12-30T12:08:49+09:00",
-  "total_count": 0,
+  "updated_at": "2026-12-30T20:00:39+09:00",
+  "total_count": 1,
   "errors": {
-    "snuh": null,
+    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7ff25b453710>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
     "severance": null
   },
-  "jobs": []
+  "jobs": [
+    {
+      "hospital": "세브란스병원-신촌",
+      "source": "YUHS Recruiter",
+      "title": "[일반-신촌] 임상병리사(정규직전환조건 계약직) 세브)호흡기내과 26.12 모집",
+      "status": "접수중",
+      "career_type": "일반채용",
+      "application_period": "2026.12.30 00:00 ~ 2027.01.08 23:59",
+      "deadline_count": 9,
+      "positions": [
+        {
+          "employment_type": "정규직 전환조건",
+          "department": "",
+          "headcount": "1명",
+          "qualification": "임상병리사 면허",
+          "contract_period": ""
+        }
+      ],
+      "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276608&systemKindCode=MRS2",
+      "jobnotice_sn": 276608,
+      "scraped_at": "2026-12-30T19:59:49+09:00"
+    }
+  ]
 }
