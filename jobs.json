@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T17:45:42+09:00",
+  "updated_at": "2027-01-02T01:59:54+09:00",
   "total_count": 3,
   "errors": {
-    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7effd25c4d90>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
+    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7f0cfee531d0>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
     "severance": null
   },
   "jobs": [
@@ -13,7 +13,7 @@
       "status": "접수중",
       "career_type": "일반채용",
       "application_period": "2026.12.31 00:00 ~ 2027.01.09 23:59",
-      "deadline_count": 8,
+      "deadline_count": 7,
       "positions": [
         {
           "employment_type": "계약직",
@@ -25,7 +25,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276694&systemKindCode=MRS2",
       "jobnotice_sn": 276694,
-      "scraped_at": "2027-01-01T17:44:57+09:00"
+      "scraped_at": "2027-01-02T01:59:06+09:00"
     },
     {
       "hospital": "세브란스병원-신촌",
@@ -34,7 +34,7 @@
       "status": "접수중",
       "career_type": "일반채용",
       "application_period": "2026.12.30 00:00 ~ 2027.01.08 23:59",
-      "deadline_count": 7,
+      "deadline_count": 6,
       "positions": [
         {
           "employment_type": "정규직 전환조건",
@@ -46,7 +46,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276608&systemKindCode=MRS2",
       "jobnotice_sn": 276608,
-      "scraped_at": "2027-01-01T17:44:58+09:00"
+      "scraped_at": "2027-01-02T01:59:07+09:00"
     },
     {
       "hospital": "세브란스병원-신촌",
@@ -55,7 +55,7 @@
       "status": "접수중",
       "career_type": "일반채용",
       "application_period": "2026.12.31 00:00 ~ 2027.01.06 23:59",
-      "deadline_count": 5,
+      "deadline_count": 4,
       "positions": [
         {
           "employment_type": "계약직",
@@ -67,7 +67,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276570&systemKindCode=MRS2",
       "jobnotice_sn": 276570,
-      "scraped_at": "2027-01-01T17:44:58+09:00"
+      "scraped_at": "2027-01-02T01:59:07+09:00"
     }
   ]
 }
