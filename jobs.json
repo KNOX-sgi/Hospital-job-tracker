@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T12:00:05+09:00",
+  "updated_at": "2027-01-02T18:56:12+09:00",
   "total_count": 3,
   "errors": {
-    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7fb6b8ea3810>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
+    "snuh": "HTTPSConnectionPool(host='recruit.snuh.org', port=443): Max retries exceeded with url: /joining/recruit/list.do?pageIndex=1&career_cd=&spt_field=&searchKey=&searchWord= (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruit.snuh.org', port=443) at 0x7fe427d67710>, 'Connection to recruit.snuh.org timed out. (connect timeout=20)'))",
     "severance": null
   },
   "jobs": [
@@ -25,7 +25,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276694&systemKindCode=MRS2",
       "jobnotice_sn": 276694,
-      "scraped_at": "2027-01-02T11:59:20+09:00"
+      "scraped_at": "2027-01-02T18:55:27+09:00"
     },
     {
       "hospital": "세브란스병원-신촌",
@@ -46,7 +46,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276608&systemKindCode=MRS2",
       "jobnotice_sn": 276608,
-      "scraped_at": "2027-01-02T11:59:21+09:00"
+      "scraped_at": "2027-01-02T18:55:28+09:00"
     },
     {
       "hospital": "세브란스병원-신촌",
@@ -67,7 +67,7 @@
       ],
       "detail_url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=276570&systemKindCode=MRS2",
       "jobnotice_sn": 276570,
-      "scraped_at": "2027-01-02T11:59:21+09:00"
+      "scraped_at": "2027-01-02T18:55:28+09:00"
     }
   ]
 }
